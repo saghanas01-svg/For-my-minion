@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💛</title>
+</head>
+<body style="margin:0; font-family:Segoe UI, sans-serif; background:linear-gradient(135deg,#89CFF0,#1E90FF); text-align:center; color:#333;">
+
+  <div style="padding:40px;">
+    <h1 style="font-size:2.5rem; color:white;">Hey You 🌟</h1>
+    <p style="color:white;">I know you're not feeling great right now... so I made this just for you 💛</p>
+
+    <div style="margin:30px auto; padding:20px; background:white; border-radius:20px; width:70%; box-shadow:0 10px 20px rgba(0,0,0,0.1);">
+      <h2>Click for a smile 😊</h2>
+      <p id="joke">Press a button below!</p>
+
+      <button onclick="newJoke()" style="padding:10px 20px; margin:5px; border:none; border-radius:10px; background:#ff8fab; color:white; cursor:pointer;">😂 Joke</button>
+      <button onclick="compliment()" style="padding:10px 20px; margin:5px; border:none; border-radius:10px; background:#6ec6ff; color:white; cursor:pointer;">💬 Compliment</button>
+      <button onclick="motivate()" style="padding:10px 20px; margin:5px; border:none; border-radius:10px; background:#7ed957; color:white; cursor:pointer;">🔥 Motivation</button>
+      <button onclick="hug()" style="padding:10px 20px; margin:5px; border:none; border-radius:10px; background:#f9c74f; color:white; cursor:pointer;">🤗 Virtual Hug</button>
+    </div>
+
+    <div style="margin-top:50px; padding:30px; background:rgba(255,255,255,0.9); border-radius:20px; width:70%; margin-left:auto; margin-right:auto; box-shadow:0 10px 20px rgba(0,0,0,0.1); line-height:1.6;">
+      <h2>A Little Letter For You 💌</h2>
+      <p>
+        Hey,<br><br>
+        I just wanted to remind you how important you are. Even on the days when things feel heavy or nothing seems right, you are still someone who makes the world better just by being in it.<br><br>
+        I know I’m not there physically, and that sucks, but I’m always here for you. No matter the distance, you’ve got me — for laughs, for rants, for everything.<br><br>
+        You’ve made my life so much brighter, and I hope this little page can make your day even a tiny bit lighter.<br><br>
+        Things will get better. And until then, I’ve got you.<br><br>
+        — Your favourite minion 🍌💛
+      </p>
+    </div>
+
+    <div style="margin-top:40px; font-size:0.9rem; opacity:0.8; color:white;">
+      Made with care, just for you ✨
+    </div>
+  </div>
+
+  <script>
+    const jokes = [
+      "Why don’t skeletons fight each other? They don’t have the guts 😂",
+      "What do you call fake spaghetti? An impasta 🍝",
+      "Why did the scarecrow win an award? Because he was outstanding in his field 🌾",
+      "What do you call cheese that isn't yours? Nacho cheese 🧀"
+    ];
+
+    const compliments = [
+      "You're honestly one of the strongest people I know 💛",
+      "You make life better just by being in it ✨",
+      "You're way more amazing than you think 😊",
+      "I'm really lucky to have you 🫶"
+    ];
+
+    const motivations = [
+      "This feeling is temporary, you got this 🔥",
+      "One step at a time, you're doing better than you think 💪",
+      "Tough times don’t last, but you do 🌟",
+      "Keep going, I believe in you 💛"
+    ];
+
+    function newJoke() {
+      const random = Math.floor(Math.random() * jokes.length);
+      document.getElementById("joke").innerText = jokes[random];
+    }
+
+    function compliment() {
+      const random = Math.floor(Math.random() * compliments.length);
+      document.getElementById("joke").innerText = compliments[random];
+    }
+
+    function motivate() {
+      const random = Math.floor(Math.random() * motivations.length);
+      document.getElementById("joke").innerText = motivations[random];
+    }
+
+    function hug() {
+      document.getElementById("joke").innerText = "Sending you the biggest virtual hug 🤗💛";
+    }
+  </script>
+
+</body>
+</html>
